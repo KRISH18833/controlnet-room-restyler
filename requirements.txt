@@ -1,0 +1,9 @@
+diffusers>=0.30.0
+transformers
+accelerate
+safetensors
+opencv-python-headless
+pillow
+numpy
+gradio
+torch
