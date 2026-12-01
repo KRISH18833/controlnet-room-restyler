@@ -8,10 +8,10 @@ Follow these steps in order in a new Google Colab notebook:
 3. Under **Hardware accelerator**, select **T4 GPU**, then click **Save**.
 
 ## 2. Clone the Repository
-Run the following in a code cell (replace `<YOUR_USERNAME>` with your GitHub username or repo URL):
+Run the following in a code cell:
 
 ```python
-!git clone https://github.com/<YOUR_USERNAME>/controlnet-room-restyler.git
+!git clone https://github.com/KRISH18833/controlnet-room-restyler.git
 %cd controlnet-room-restyler
 ```
 
