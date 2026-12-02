@@ -1,11 +1,5 @@
-import inspect
 import os
 import sys
-from pathlib import Path
-import torch
-import gradio as gr
-from diffusers import (StableDiffusionPipeline, StableDiffusionControlNetPipeline,
-                       ControlNetModel, UniPCMultistepScheduler)
 
 try:
     import spaces
@@ -13,6 +7,13 @@ try:
 except ImportError:
     def gpu(f):
         return f
+
+import inspect
+from pathlib import Path
+import torch
+import gradio as gr
+from diffusers import (StableDiffusionPipeline, StableDiffusionControlNetPipeline,
+                       ControlNetModel, UniPCMultistepScheduler)
 
 sys.path.insert(0, "src")
 from control import make_canny
