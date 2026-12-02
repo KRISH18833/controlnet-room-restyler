@@ -85,8 +85,6 @@ class StudioGlassTheme(gr.themes.Base):
             neutral_hue=travertine,
             spacing_size=gr.themes.sizes.spacing_md,
             radius_size=gr.themes.sizes.radius_md,
-            font=("Plus Jakarta Sans", "ui-sans-serif", "system-ui", "sans-serif"),
-            font_mono=("JetBrains Mono", "ui-monospace", "monospace"),
         )
         self.set(
             body_background_fill="transparent",
@@ -247,12 +245,33 @@ body {
 }
 
 .gradio-container {
+  --font: var(--studio-font-sans);
+  --font-mono: var(--studio-font-mono);
   max-width: 1380px !important;
   margin: 0 auto !important;
   padding: 28px 24px 44px !important;
   background: transparent !important;
   font-family: var(--studio-font-sans) !important;
   color: var(--studio-ink) !important;
+}
+
+.gradio-container h2,
+.gradio-container h3 {
+  font-family: var(--studio-font-sans) !important;
+}
+
+.gradio-container button,
+.gradio-container input,
+.gradio-container textarea,
+.gradio-container select {
+  font-family: var(--studio-font-sans) !important;
+}
+
+.gradio-container code,
+.gradio-container pre,
+.gradio-container input[type="number"] {
+  font-family: var(--studio-font-mono) !important;
+  font-variant-numeric: tabular-nums;
 }
 
 .studio-header {
