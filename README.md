@@ -76,4 +76,4 @@ controlnet-room-restyler/
 - Input room photos from Unsplash (see [inputs/SOURCES.md](inputs/SOURCES.md) for photographers and licenses).
 - Base and conditioning models by RunwayML / Stability AI (`stable-diffusion-v1-5`) and Lvmin Zhang (`lllyasviel/sd-controlnet-canny`).
 
-Live demo: <HF_SPACE_URL>
+Live demo: https://huggingface.co/spaces/ash1807/controlnet-room-restyler
