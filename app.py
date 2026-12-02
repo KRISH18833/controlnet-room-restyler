@@ -7,6 +7,13 @@ import gradio as gr
 from diffusers import (StableDiffusionPipeline, StableDiffusionControlNetPipeline,
                        ControlNetModel, UniPCMultistepScheduler)
 
+try:
+    import spaces
+    gpu = spaces.GPU(duration=90)
+except ImportError:
+    def gpu(f):
+        return f
+
 sys.path.insert(0, "src")
 from control import make_canny
 
@@ -30,6 +37,7 @@ cpipe.scheduler = UniPCMultistepScheduler.from_config(cpipe.scheduler.config)
 tpipe = StableDiffusionPipeline(**{k: v for k, v in cpipe.components.items() if k != "controlnet"}).to(DEVICE)
 
 
+@gpu
 def run(image, style, extra, strength, steps, low, high, size, compare, seed):
     if image is None:
         raise gr.Error("Upload a room photo first.")
