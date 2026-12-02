@@ -1,8 +1,7 @@
 import os
-import sys
 
 try:
-    import spaces
+    import spaces  # type: ignore
     gpu = spaces.GPU(duration=90)
 except ImportError:
     def gpu(f):
@@ -15,8 +14,7 @@ import gradio as gr
 from diffusers import (StableDiffusionPipeline, StableDiffusionControlNetPipeline,
                        ControlNetModel, UniPCMultistepScheduler)
 
-sys.path.insert(0, "src")
-from control import make_canny
+from src.control import make_canny
 
 BASE = "stable-diffusion-v1-5/stable-diffusion-v1-5"
 CN = "lllyasviel/sd-controlnet-canny"
